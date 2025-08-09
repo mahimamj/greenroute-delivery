@@ -1,0 +1,17 @@
+# Node & build
+node_modules/
+build/
+dist/
+.cache/
+
+# env / sensitive
+.env
+
+# OS / misc
+.DS_Store
+npm-debug.log
+yarn-error.log
+
+# Python artifacts (if any)
+*.pyc
+*.sqlite

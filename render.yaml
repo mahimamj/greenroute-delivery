@@ -1,0 +1,24 @@
+services:
+  # PostgreSQL Database
+  - type: pserv
+    name: zomato-postgres
+    env: python
+    plan: free
+    databaseName: agentsdb
+    databaseUser: postgres
+
+  # Backend Web Service
+  - type: web
+    name: zomato-backend
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --config gunicorn.conf.py server:app
+    envVars:
+      - key: FLASK_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: zomato-postgres
+          property: connectionString
+    healthCheckPath: /health 

@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5a6ba0f396f3f19028af9ee3847622ac {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_5a6ba0f396f3f19028af9ee3847622ac" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5a6ba0f396f3f19028af9ee3847622ac = L.map(
+                "map_5a6ba0f396f3f19028af9ee3847622ac",
+                {
+                    center: [30.30648888888889, 78.03353333333332],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_2971e4df493767b3ccd0cbd43c37b40a = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_2971e4df493767b3ccd0cbd43c37b40a.addTo(map_5a6ba0f396f3f19028af9ee3847622ac);
+        
+    
+            var poly_line_185f22eb0ccdf054635771214c674ed8 = L.polyline(
+                [[30.3019276, 78.0109334], [30.3022295, 78.010215], [30.3020418, 78.0099914], [30.3014396, 78.0093891], [30.2998445, 78.0076742], [30.2999189, 78.0075843], [30.3025912, 78.0104136], [30.3025912, 78.0104136], [30.3028519, 78.0106043], [30.3035584, 78.0110639], [30.3044577, 78.0118501], [30.3045087, 78.0118992], [30.3046512, 78.0120426], [30.3047366, 78.0121236], [30.304668, 78.0122037], [30.3045777, 78.0121089], [30.3038146, 78.0114302], [30.3031021, 78.0123196], [30.3031021, 78.0123196], [30.3029037, 78.0125509], [30.3028474, 78.0125025], [30.3008999, 78.0122718], [30.3004564, 78.0128414], [30.2987372, 78.0138525], [30.2981103, 78.0135538], [30.2975143, 78.0132736], [30.2972108, 78.0135706], [30.2966956, 78.0139973], [30.2966187, 78.0140059], [30.2962788, 78.0146307], [30.2961732, 78.0148778], [30.2955734, 78.0150372], [30.2954874, 78.0150481], [30.2952145, 78.0150323], [30.2949632, 78.0150441], [30.294763, 78.0150875], [30.294017, 78.015115], [30.2933884, 78.0152451], [30.2931642, 78.0152886], [30.2928967, 78.0153376], [30.2927079, 78.0153885], [30.2923374, 78.0154905], [30.2889191, 78.016642], [30.2888602, 78.0176041], [30.2888581, 78.0176964], [30.2888101, 78.0181763], [30.2887489, 78.0189933], [30.2886445, 78.0189878], [30.2878993, 78.0180587], [30.2874809, 78.0185996], [30.2872733, 78.0188959], [30.2869293, 78.019404], [30.2868113, 78.0195842], [30.2866862, 78.0197941], [30.2864807, 78.0201823], [30.286062, 78.0206564], [30.2853388, 78.0211305], [30.2850418, 78.0213618], [30.2847615, 78.0216394], [30.2843307, 78.0223925], [30.2840481, 78.0223408], [30.2833751, 78.0222394], [30.2825102, 78.0221209], [30.2822263, 78.0221487], [30.2819033, 78.0223154], [30.2817261, 78.0225112], [30.2816471, 78.0226343], [30.2809861, 78.023403], [30.2801259, 78.0244031], [30.2796171, 78.0250069], [30.279474, 78.0251724], [30.2792781, 78.0253988], [30.2785262, 78.0269864], [30.2782728, 78.0277596], [30.2782126, 78.02791], [30.2780928, 78.0281958], [30.277796, 78.0288965], [30.2776777, 78.0291376], [30.2774757, 78.0296512], [30.2772806, 78.0300911], [30.2769673, 78.030881], [30.2767953, 78.0312927], [30.2755022, 78.0308488], [30.27523, 78.0312297], [30.2751466, 78.0315408], [30.2746964, 78.0318439], [30.2746565, 78.0322834], [30.2744209, 78.0326241], [30.2730177, 78.0305327], [30.2730177, 78.0305327], [30.2718209, 78.0305585], [30.2717695, 78.0305435], [30.2712845, 78.0305717], [30.2706198, 78.0302508], [30.2706198, 78.0302508], [30.2690706, 78.029065]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_5a6ba0f396f3f19028af9ee3847622ac);
+        
+    
+            poly_line_185f22eb0ccdf054635771214c674ed8.bindTooltip(
+                `<div>
+                     Cluster 0 route ≈ 6.91 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_071621e28428ad9d6279af98d658faff = L.marker(
+                [30.302, 78.0113],
+                {
+}
+            ).addTo(map_5a6ba0f396f3f19028af9ee3847622ac);
+        
+    
+            var icon_73858153949ae6728a2a021dd868906b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d12f5558b1b3b94534e9910f2b92d584 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_313064ade2c2364f76d7f6b0c40b87fa = $(`<div id="html_313064ade2c2364f76d7f6b0c40b87fa" style="width: 100.0%; height: 100.0%;"><b>45/2, Balaji Vihar, GMS Road, Dehradun</b><br>(30.302, 78.0113)</div>`)[0];
+                popup_d12f5558b1b3b94534e9910f2b92d584.setContent(html_313064ade2c2364f76d7f6b0c40b87fa);
+            
+        
+
+        marker_071621e28428ad9d6279af98d658faff.bindPopup(popup_d12f5558b1b3b94534e9910f2b92d584)
+        ;
+
+        
+    
+    
+            marker_071621e28428ad9d6279af98d658faff.bindTooltip(
+                `<div>
+                     Cluster 0 – Stop 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_071621e28428ad9d6279af98d658faff.setIcon(icon_73858153949ae6728a2a021dd868906b);
+            
+    
+            var marker_ba27ec192b779e4f54d277250ca617aa = L.marker(
+                [30.3025, 78.0109],
+                {
+}
+            ).addTo(map_5a6ba0f396f3f19028af9ee3847622ac);
+        
+    
+            var icon_2eb6e2c26c2fc21d057c9f3f66490cdc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2dbf85b65133c6691cf3cbf1733f6efe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e1d416ef9be99725c445223352b7c15 = $(`<div id="html_8e1d416ef9be99725c445223352b7c15" style="width: 100.0%; height: 100.0%;"><b>House No. 8, Kailashpuri, GMS Road, Dehradun</b><br>(30.3025, 78.0109)</div>`)[0];
+                popup_2dbf85b65133c6691cf3cbf1733f6efe.setContent(html_8e1d416ef9be99725c445223352b7c15);
+            
+        
+
+        marker_ba27ec192b779e4f54d277250ca617aa.bindPopup(popup_2dbf85b65133c6691cf3cbf1733f6efe)
+        ;
+
+        
+    
+    
+            marker_ba27ec192b779e4f54d277250ca617aa.bindTooltip(
+                `<div>
+                     Cluster 0 – Stop 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ba27ec192b779e4f54d277250ca617aa.setIcon(icon_2eb6e2c26c2fc21d057c9f3f66490cdc);
+            
+    
+            var marker_d6c1cc7b161d4887077819f2f2cdb55e = L.marker(
+                [30.303, 78.0121],
+                {
+}
+            ).addTo(map_5a6ba0f396f3f19028af9ee3847622ac);
+        
+    
+            var icon_9a1ea53d3ca8cf8a19d0defc45e0f277 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_30ef28c3b76287df5dfec03a2b75f4ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9beea713f29837e870cbfa2071a3f584 = $(`<div id="html_9beea713f29837e870cbfa2071a3f584" style="width: 100.0%; height: 100.0%;"><b>128, Green Park Society, GMS Road, Dehradun</b><br>(30.303, 78.0121)</div>`)[0];
+                popup_30ef28c3b76287df5dfec03a2b75f4ec.setContent(html_9beea713f29837e870cbfa2071a3f584);
+            
+        
+
+        marker_d6c1cc7b161d4887077819f2f2cdb55e.bindPopup(popup_30ef28c3b76287df5dfec03a2b75f4ec)
+        ;
+
+        
+    
+    
+            marker_d6c1cc7b161d4887077819f2f2cdb55e.bindTooltip(
+                `<div>
+                     Cluster 0 – Stop 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d6c1cc7b161d4887077819f2f2cdb55e.setIcon(icon_9a1ea53d3ca8cf8a19d0defc45e0f277);
+            
+    
+            var marker_91b0b0ba4dd41439d2520c421e4313da = L.marker(
+                [30.2725, 78.0284],
+                {
+}
+            ).addTo(map_5a6ba0f396f3f19028af9ee3847622ac);
+        
+    
+            var icon_f7cff241b1de780ab89824552818dabb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9eccd5a0ab0300b1ee010f8ba0fdc788 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3040214aa75af34b05e6b7738c989c36 = $(`<div id="html_3040214aa75af34b05e6b7738c989c36" style="width: 100.0%; height: 100.0%;"><b>12/3, Shastri Nagar, Clement Town, Dehradun</b><br>(30.2725, 78.0284)</div>`)[0];
+                popup_9eccd5a0ab0300b1ee010f8ba0fdc788.setContent(html_3040214aa75af34b05e6b7738c989c36);
+            
+        
+
+        marker_91b0b0ba4dd41439d2520c421e4313da.bindPopup(popup_9eccd5a0ab0300b1ee010f8ba0fdc788)
+        ;
+
+        
+    
+    
+            marker_91b0b0ba4dd41439d2520c421e4313da.bindTooltip(
+                `<div>
+                     Cluster 0 – Stop 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_91b0b0ba4dd41439d2520c421e4313da.setIcon(icon_f7cff241b1de780ab89824552818dabb);
+            
+    
+            var marker_85c269bb8480a73c7853d52bc76e7141 = L.marker(
+                [30.2713, 78.0272],
+                {
+}
+            ).addTo(map_5a6ba0f396f3f19028af9ee3847622ac);
+        
+    
+            var icon_6d7e056ddc76d396140460d1a44db526 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f6521e3c2e715ada71ae2500dc87b6fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_040dc8ca97cbd14e5da7242a4c88b6ff = $(`<div id="html_040dc8ca97cbd14e5da7242a4c88b6ff" style="width: 100.0%; height: 100.0%;"><b>Flat 203, Sai Apartment, Clement Town, Dehradun</b><br>(30.2713, 78.0272)</div>`)[0];
+                popup_f6521e3c2e715ada71ae2500dc87b6fe.setContent(html_040dc8ca97cbd14e5da7242a4c88b6ff);
+            
+        
+
+        marker_85c269bb8480a73c7853d52bc76e7141.bindPopup(popup_f6521e3c2e715ada71ae2500dc87b6fe)
+        ;
+
+        
+    
+    
+            marker_85c269bb8480a73c7853d52bc76e7141.bindTooltip(
+                `<div>
+                     Cluster 0 – Stop 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_85c269bb8480a73c7853d52bc76e7141.setIcon(icon_6d7e056ddc76d396140460d1a44db526);
+            
+    
+            var marker_c5b88cb8c6676b1694d18b5e547ba85e = L.marker(
+                [30.2708, 78.0265],
+                {
+}
+            ).addTo(map_5a6ba0f396f3f19028af9ee3847622ac);
+        
+    
+            var icon_254162bd73f47c5ddbe4c83ccb8e1f35 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ad3f0f78769a0e0c04a086b462df08d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e084b6b66a30264dc9e240abe44069f0 = $(`<div id="html_e084b6b66a30264dc9e240abe44069f0" style="width: 100.0%; height: 100.0%;"><b>House No. 19, Turner Road, Clement Town, Dehradun</b><br>(30.2708, 78.0265)</div>`)[0];
+                popup_ad3f0f78769a0e0c04a086b462df08d5.setContent(html_e084b6b66a30264dc9e240abe44069f0);
+            
+        
+
+        marker_c5b88cb8c6676b1694d18b5e547ba85e.bindPopup(popup_ad3f0f78769a0e0c04a086b462df08d5)
+        ;
+
+        
+    
+    
+            marker_c5b88cb8c6676b1694d18b5e547ba85e.bindTooltip(
+                `<div>
+                     Cluster 0 – Stop 6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c5b88cb8c6676b1694d18b5e547ba85e.setIcon(icon_254162bd73f47c5ddbe4c83ccb8e1f35);
+            
+    
+            var poly_line_dd1a70dc4483a0d15ba84a44f78057d3 = L.polyline(
+                [[30.3151292, 78.0571835], [30.3156987, 78.0575216], [30.3156987, 78.0575216], [30.3165095, 78.0580022], [30.3167595, 78.05815], [30.3178373, 78.058024], [30.3181392, 78.0574036], [30.3187322, 78.0561362], [30.3188134, 78.0559416], [30.3206723, 78.0558203], [30.3212529, 78.0557828], [30.3218257, 78.0557459], [30.323282, 78.0556629], [30.3246916, 78.0555953], [30.3247077, 78.0554748], [30.3251417, 78.0555736], [30.3258144, 78.055033], [30.3260521, 78.0551701], [30.3262556, 78.0547435], [30.3265726, 78.0543712], [30.3266931, 78.0545584], [30.3268098, 78.054751], [30.3275271, 78.0541881], [30.32788, 78.0538137], [30.3281774, 78.0532765], [30.3284817, 78.0527147], [30.3296617, 78.0530392], [30.3297245, 78.0530554], [30.3300755, 78.0531461], [30.330931, 78.0533867], [30.3313187, 78.0534974], [30.3317062, 78.0536095], [30.3321006, 78.0535456], [30.3321618, 78.0535038], [30.3342677, 78.052469], [30.3343402, 78.0524132], [30.3343859, 78.0524849], [30.3352065, 78.0537934], [30.3354413, 78.0541407], [30.3358389, 78.0546555], [30.3360359, 78.0546796], [30.3382564, 78.0526726], [30.33893, 78.0521251], [30.3391534, 78.0519821], [30.3402587, 78.0511551], [30.3401185, 78.0506829], [30.3399444, 78.050157], [30.3399039, 78.0500249], [30.3396706, 78.0492773], [30.3395906, 78.0490474], [30.3394358, 78.0485362], [30.338815, 78.0492278], [30.3380417, 78.0497856], [30.3372592, 78.049205], [30.3372592, 78.049205], [30.3372239, 78.048924], [30.3377106, 78.0487914]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_5a6ba0f396f3f19028af9ee3847622ac);
+        
+    
+            poly_line_dd1a70dc4483a0d15ba84a44f78057d3.bindTooltip(
+                `<div>
+                     Cluster 1 route ≈ 4.11 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_4f01a61c2d6b976dffdde8bcb1b02f68 = L.marker(
+                [30.3155, 78.0568],
+                {
+}
+            ).addTo(map_5a6ba0f396f3f19028af9ee3847622ac);
+        
+    
+            var icon_7bd78705db796f3fa24e3ef41a703ad0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d0de9c437a75adcbab20ab4440239d1e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b88792c695e8bfee2568dd7cb56fda88 = $(`<div id="html_b88792c695e8bfee2568dd7cb56fda88" style="width: 100.0%; height: 100.0%;"><b>33, Indra Nagar Phase 1, Indra Nagar Colony, Dehradun</b><br>(30.3155, 78.0568)</div>`)[0];
+                popup_d0de9c437a75adcbab20ab4440239d1e.setContent(html_b88792c695e8bfee2568dd7cb56fda88);
+            
+        
+
+        marker_4f01a61c2d6b976dffdde8bcb1b02f68.bindPopup(popup_d0de9c437a75adcbab20ab4440239d1e)
+        ;
+
+        
+    
+    
+            marker_4f01a61c2d6b976dffdde8bcb1b02f68.bindTooltip(
+                `<div>
+                     Cluster 1 – Stop 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4f01a61c2d6b976dffdde8bcb1b02f68.setIcon(icon_7bd78705db796f3fa24e3ef41a703ad0);
+            
+    
+            var marker_466cf3c9c3812623fed4a2868f987ef9 = L.marker(
+                [30.3162, 78.0573],
+                {
+}
+            ).addTo(map_5a6ba0f396f3f19028af9ee3847622ac);
+        
+    
+            var icon_eb007a3a16c0d9ccb2c8826a70de6906 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e9e34a7941eebb5dc068dbd553d00d97 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cb44249dcac40d32a57b9e5428f1ea66 = $(`<div id="html_cb44249dcac40d32a57b9e5428f1ea66" style="width: 100.0%; height: 100.0%;"><b>B-14, Shanti Vihar, Indra Nagar Colony, Dehradun</b><br>(30.3162, 78.0573)</div>`)[0];
+                popup_e9e34a7941eebb5dc068dbd553d00d97.setContent(html_cb44249dcac40d32a57b9e5428f1ea66);
+            
+        
+
+        marker_466cf3c9c3812623fed4a2868f987ef9.bindPopup(popup_e9e34a7941eebb5dc068dbd553d00d97)
+        ;
+
+        
+    
+    
+            marker_466cf3c9c3812623fed4a2868f987ef9.bindTooltip(
+                `<div>
+                     Cluster 1 – Stop 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_466cf3c9c3812623fed4a2868f987ef9.setIcon(icon_eb007a3a16c0d9ccb2c8826a70de6906);
+            
+    
+            var marker_7704a45e7a272f08ede77599e7a42235 = L.marker(
+                [30.3374, 78.0492],
+                {
+}
+            ).addTo(map_5a6ba0f396f3f19028af9ee3847622ac);
+        
+    
+            var icon_8c1473bba26ad4b336a8125ec2d6141e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_92299c88493b290c142161874005682f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_92ab758ae29e68d6e7c4ae855b730e62 = $(`<div id="html_92ab758ae29e68d6e7c4ae855b730e62" style="width: 100.0%; height: 100.0%;"><b>24, Yamuna Colony Extension, Karanpur, Dehradun</b><br>(30.3374, 78.0492)</div>`)[0];
+                popup_92299c88493b290c142161874005682f.setContent(html_92ab758ae29e68d6e7c4ae855b730e62);
+            
+        
+
+        marker_7704a45e7a272f08ede77599e7a42235.bindPopup(popup_92299c88493b290c142161874005682f)
+        ;
+
+        
+    
+    
+            marker_7704a45e7a272f08ede77599e7a42235.bindTooltip(
+                `<div>
+                     Cluster 1 – Stop 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7704a45e7a272f08ede77599e7a42235.setIcon(icon_8c1473bba26ad4b336a8125ec2d6141e);
+            
+    
+            var marker_e001a9907836275481f56e107867c337 = L.marker(
+                [30.338, 78.0486],
+                {
+}
+            ).addTo(map_5a6ba0f396f3f19028af9ee3847622ac);
+        
+    
+            var icon_93e411fecfce5e358943ee7cae29f7c4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_65d6265fb3ebed3af67f587cd4339d2a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_53891c8d89ec4f94deab4ce6ec92275e = $(`<div id="html_53891c8d89ec4f94deab4ce6ec92275e" style="width: 100.0%; height: 100.0%;"><b>Flat A-1, Ashirwad Apartments, Karanpur, Dehradun</b><br>(30.338, 78.0486)</div>`)[0];
+                popup_65d6265fb3ebed3af67f587cd4339d2a.setContent(html_53891c8d89ec4f94deab4ce6ec92275e);
+            
+        
+
+        marker_e001a9907836275481f56e107867c337.bindPopup(popup_65d6265fb3ebed3af67f587cd4339d2a)
+        ;
+
+        
+    
+    
+            marker_e001a9907836275481f56e107867c337.bindTooltip(
+                `<div>
+                     Cluster 1 – Stop 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e001a9907836275481f56e107867c337.setIcon(icon_93e411fecfce5e358943ee7cae29f7c4);
+            
+</script>
+</html>
